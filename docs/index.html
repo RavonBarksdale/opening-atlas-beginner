@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fcf9f2">
+  <meta name="description" content="Learn 24 chess openings at your own pace. Try each move on the board, see why it works and compare replies to the same position.">
+  <title>Opening Atlas | Learn chess openings</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="guide.css">
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="shell bar">
+        <a class="wordmark" href="./"><img src="mark.svg" width="46" height="46" alt="">Opening Atlas</a>
+        <button class="browse" data-act="library" aria-haspopup="dialog">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.3"/><rect x="14" y="3" width="7" height="7" rx="1.3"/><rect x="3" y="14" width="7" height="7" rx="1.3"/><rect x="14" y="14" width="7" height="7" rx="1.3"/></svg>
+          Browse openings
+        </button>
+      </div>
+    </header>
+    <main class="shell" id="lesson">
+      <div class="board-area">
+        <div class="frame">
+          <div id="board" role="group" aria-label="Chessboard"></div>
+          <div id="notice" role="status"></div>
+        </div>
+      </div>
+      <section id="panel" aria-label="Opening lesson"></section>
+    </main>
+    <noscript>Please enable JavaScript to play the moves on the board.</noscript>
+    <div class="scenery" aria-hidden="true"></div>
+  </div>
+  <dialog id="explore" aria-labelledby="dialog-title"></dialog>
+  <div class="sr" id="announce" role="status" aria-live="polite"></div>
+  <script type="module" src="guide.mjs"></script>
+</body>
+</html>
